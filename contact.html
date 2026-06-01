@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联机 / 联系方式 · 蒙津源作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-crt="off" data-page="detail" data-cart="contact">
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="statusbar">
+    <div class="statusbar__left">
+      <a href="index.html" class="logo">▣ 蒙津源_OS</a>
+    </div>
+    <nav class="statusbar__nav" aria-label="主导航">
+      <a href="index.html">主页</a>
+      <a href="about.html">关于</a>      <a href="contact.html" class="is-active">联机</a>
+    </nav>
+    <div class="statusbar__right">
+      <span class="badge badge--pink"><span class="badge__dot"></span> 交互设计 (UX) 岗位</span>
+      <button class="btn-ghost" id="lang-toggle">中 / EN</button>
+      <button class="btn-ghost" id="mute-toggle" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main class="detail">
+
+    <p class="crumb"><a href="index.html">主菜单</a><span class="crumb__sep">/</span>系统<span class="crumb__sep">/</span>联机</p>
+
+    <section class="hero" data-theme="contact">
+      <img class="hero__art" src="assets/figma/背景新.png" alt="" aria-hidden="true" />
+      <div class="hero__top">
+        <div class="hero__no">✉</div>
+        <div class="hero__kind">SYS · 存档 / 联机</div>
+      </div>
+      <div class="hero__title-en">CONTACT</div>
+      <h1 class="hero__title-cn">联机 · 取得联系</h1>
+      <p class="hero__sub">"是否要联机？<strong style="color:var(--accent-lime)">YES</strong> / NO"——点击下方任一存档槽即可。</p>
+    </section>
+
+    <!-- Save Slots -->
+    <section class="section" data-theme="about">
+      <div class="section__h">
+        请选择存档
+        <span class="section__h-en">Select a Save Slot</span>
+      </div>
+
+      <div style="margin-top: 20px;">
+
+        <a class="save-slot" href="tel:+8617878550230">
+          <div class="save-slot__no">01</div>
+          <div>
+            <div class="save-slot__label">SAVE 01 · 微信 / 电话</div>
+            <div class="save-slot__name">蒙津源 (WeChat / Mobile)</div>
+          </div>
+          <div class="save-slot__value">178-7855-0230</div>
+        </a>
+
+        <a class="save-slot" href="mailto:245749503@qq.com">
+          <div class="save-slot__no">02</div>
+          <div>
+            <div class="save-slot__label">SAVE 02 · 邮箱</div>
+            <div class="save-slot__name">Email</div>
+          </div>
+          <div class="save-slot__value">245749503@qq.com</div>
+        </a>
+
+        <a class="save-slot" href="#" onclick="alert('请告知 GitHub 用户名以填入此处');return false;">
+          <div class="save-slot__no">03</div>
+          <div>
+            <div class="save-slot__label">SAVE 03 · GitHub</div>
+            <div class="save-slot__name">GitHub Profile</div>
+          </div>
+          <div class="save-slot__value">@username (待填)</div>
+        </a>
+
+        <a class="save-slot" href="#" onclick="alert('简历 PDF 待放入 /assets 目录');return false;">
+          <div class="save-slot__no">04</div>
+          <div>
+            <div class="save-slot__label">SAVE 04 · 简历下载</div>
+            <div class="save-slot__name">Resume.pdf</div>
+          </div>
+          <div class="save-slot__value">下载完整简历 →</div>
+        </a>
+
+        <a class="save-slot" href="#" onclick="alert('或者直接下载这份作品集 PDF');return false;">
+          <div class="save-slot__no">05</div>
+          <div>
+            <div class="save-slot__label">SAVE 05 · 作品集 PDF</div>
+            <div class="save-slot__name">Portfolio_2026.pdf</div>
+          </div>
+          <div class="save-slot__value">下载 PDF 版作品集 →</div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 求职意向 -->
+    <section class="section" data-theme="about">
+      <div class="section__h">
+        求职意向
+        <span class="section__h-en">Looking For</span>
+      </div>
+      <div class="grid-3" style="margin-top: 16px;">
+        <div class="feature"><div class="feature__icon">▸</div><div class="feature__h">方向</div><div class="feature__body">游戏体验设计 · 交互设计 · UX 研究</div></div>
+        <div class="feature"><div class="feature__icon">▸</div><div class="feature__h">形式</div><div class="feature__body">交互设计 (UX) 岗位 · <strong>全职</strong></div></div>
+        <div class="feature"><div class="feature__icon">▸</div><div class="feature__h">城市</div><div class="feature__body"><strong>优先广州</strong></div></div>
+      </div>
+    </section>
+
+    <!-- 致谢 -->
+    <section class="section" data-theme="about">
+      <div class="section__h">
+        Thanks
+        <span class="section__h-en">感谢你看到这里</span>
+      </div>
+      <div class="section__body" style="text-align: center; padding: 20px 0;">
+        <p style="font-family: var(--font-pixel-en); font-size: 28px; color: var(--accent-lime); margin: 12px 0;">Thanks.</p>
+        <p>非常感谢您抽出宝贵的时间了解我的作品集，<br />期盼与您一同学习、共事。</p>
+        <p style="color: var(--text-3); font-family: var(--font-mono); font-size: 12px; margin-top: 16px;">Thank you very much for taking the time to learn about my portfolio.<br />Looking forward to learning from you and making progress.</p>
+      </div>
+    </section>
+
+    <nav class="detail-nav" aria-label="卡带切换">
+      <a href="about.html" class="detail-nav__btn detail-nav__btn--prev" data-nav="prev">
+        <span class="detail-nav__caption">◀ 上一步</span>
+        <span>关于我</span>
+      </a>
+      <a href="index.html" class="detail-nav__btn detail-nav__btn--home" data-nav="home">⌂ 主菜单</a>
+      <a href="game-experience.html" class="detail-nav__btn detail-nav__btn--next" data-nav="next">
+        <span class="detail-nav__caption">回到 ▶</span>
+        <span>01 · 游戏体验概览</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="hintbar">
+    <span><kbd>B</kbd> / <kbd>Esc</kbd> 返回主菜单</span>
+    <span><kbd>M</kbd> 静音</span>
+  </footer>
+
+  <div class="crt-overlay" id="crt-overlay" aria-hidden="true"><div class="crt-line"></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

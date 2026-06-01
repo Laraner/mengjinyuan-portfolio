@@ -1,0 +1,504 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>卡带 01 · 游戏体验概览 · 蒙津源作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-crt="off" data-page="detail" data-cart="game-experience">
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="statusbar">
+    <div class="statusbar__left"><a href="index.html" class="logo">▣ 蒙津源_OS</a></div>
+    <nav class="statusbar__nav" aria-label="主导航">
+      <a href="index.html">主页</a>
+      <a href="about.html">关于</a>
+      <a href="contact.html">联机</a>
+    </nav>
+    <div class="statusbar__right">
+      <span class="badge badge--pink"><span class="badge__dot"></span> 交互设计 (UX) 岗位</span>
+      <button class="btn-ghost" id="lang-toggle">中 / EN</button>
+      <button class="btn-ghost" id="mute-toggle" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main class="detail">
+
+    <p class="crumb"><a href="index.html">主菜单</a><span class="crumb__sep">/</span>卡带 01<span class="crumb__sep">/</span>游戏体验概览</p>
+
+    <!-- HERO -->
+    <section class="hero" data-theme="game">
+      <div class="hero__bg" style="background-image:url('assets/figma/games-overview.png');"></div>
+      <div class="hero__top">
+        <div class="hero__no">01</div>
+        <div class="hero__kind">CART · 游戏体验拆解</div>
+      </div>
+      <div class="hero__title-en">GAME EXPERIENCE</div>
+      <h1 class="hero__title-cn">游戏体验概览</h1>
+      <p class="hero__sub">这里收录的 17 款游戏，是我用"游戏成就 + 体验时长 + 交互拆解"三件套精读过的样本。<br />覆盖开放世界、JRPG、休闲派对、捉宠、模拟经营、叙事步行、类魂等多个品类。</p>
+      <div class="hero__tags">
+        <span class="tag tag--theme">玩过的游戏 30+</span>
+        <span class="tag">累计 1200h+</span>
+        <span class="tag">体验拆解方法论</span>
+      </div>
+    </section>
+
+    <!-- ════════════ 屏幕窗口翻页器 · 10 款游戏拆解 ════════════ -->
+    <section class="screen-window" id="game-window" data-theme="game" aria-label="游戏拆解翻页器">
+
+      <header class="screen-window__head">
+        <div class="screen-window__title">
+          <span class="screen-window__icon" aria-hidden="true">▣</span>
+          <span class="screen-window__title-text">GAME ANALYSIS · 深度拆解</span>
+        </div>
+        <div class="screen-window__counter">
+          <span id="game-current">01</span><span class="screen-window__counter-sep">/</span><span class="screen-window__counter-total">10</span>
+        </div>
+        <div class="screen-window__controls" aria-hidden="true">
+          <span class="window-light"></span>
+          <span class="window-light"></span>
+          <span class="window-light window-light--on"></span>
+        </div>
+      </header>
+
+      <div class="screen-window__viewport">
+        <div class="screen-window__track" id="game-track">
+
+          <!-- 01 动森 -->          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">01</span>
+                <div>
+                  <h3 class="game-slide__title">集合啦！动物森友会</h3>
+                  <p class="game-slide__meta">Switch · 生活模拟 · 体验时长 455h+</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">96 个 Nook 集里游 + 任务 · 存款超百万 · 五星岛屿 · 家建别墅 30+</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p><strong>"低负担 + 高沉浸"</strong> 构建去目标化的长期陪伴体验。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 界面统一性</h4><p>所有二级界面布局/操作逻辑统一：顶部图标标签栏（L/R 切换），右摇杆滚页面，左摇杆选项目；无需记忆即可自然掌握。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 信息表达 · 场景化嵌入</h4><p>剪影、气泡、高亮等视觉语言将可交互信息嵌入场景；相机、图鉴、制作"嵌入"手机和工作台，弱化传统 UI 的割裂感。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 呼吸感</h4><p>轻量操作时画面不会暂停，背景动物仍在活动；对话气泡动态变形 + 文字逐字浮现 + 不同情绪不同样式。</p></article>
+                <article class="mod mod--warn"><h4 class="mod__h">⚠ 不足</h4><p>局部信息提示（如设计卡片切换方式）存在隐性成本，影响功能可发现性。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-动物森友会.png" alt="动物森友会主界面" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-动物森友会-对话.jpg" alt="动物森友会对话气泡" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/imge-动物森友会-氛围图.jpg" alt="动物森友会氛围图" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 02 健身环 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">02</span>
+                <div>
+                  <h3 class="game-slide__title">健身环大冒险</h3>
+                  <p class="game-slide__meta">Switch · 体感游戏 / RPG · 体验时长 55h+</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">等级 120 级</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p><strong>"游戏化 + 真实反馈"</strong> 融合，把高阻力行为转化为可持续的主动选择。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 语境与预期</h4><p>健身房语境 + 教练式引导，建立"这是有效训练"的正确心理预期。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 玩法翻译</h4><p>关卡挑战 + RPG 成长体系，把重复训练转译为有目标的冒险进程，激发内外部动机。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 多通道反馈闭环</h4><p>身体发力 → 攻击 / 成长 / 进度解锁的实时映射 + 视觉燃烧 + 震动 + 实时数据，让"疲惫"被具象化为"有效努力"。</p></article>
+                <article class="mod mod--warn"><h4 class="mod__h">⚠ 局限</h4><p>对反馈依赖较强；一旦反馈弱化，可能影响持续动力。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-健身环大冒险.png" alt="健身环大冒险" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 03 塞尔达 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">03</span>
+                <div>
+                  <h3 class="game-slide__title">塞尔达传说：王国之泪 / 旷野之息</h3>
+                  <p class="game-slide__meta">Switch · 开放世界 ARPG · 体验时长 400h+</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">主线完成 · 旷野之息全神庙打开 · 全任务完成 · DLC 完成</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p>以<strong>"无感化"</strong> 为核心目标的 UI 设计，近 400 小时几乎从未打断对世界的沉浸。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 克制的 HUD</h4><p>仅保留血量 / 究极手 / 装备栏，分别置于左上与右下；"临近触发"原则——只有靠近可交互对象时才出现提示，大幅降低初期认知负荷。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 叙事融合</h4><p>所有菜单通过"普尔亚平板"呈现，外观呼应"左纳乌"科技风格（荧蓝光效 / 屏幕扫描纹），让玩家产生"正手持游戏内设备"的代入感。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 地图分层</h4><p>"信息分层 + 优先级控制"——低饱和单色底图 + 高饱和锚点 + 弹窗式叠加，在"高信息密度"与"低认知成本"之间建立稳定视觉秩序。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-塞尔达-地图.png" alt="塞尔达地图系统" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-塞尔达-战斗.png" alt="塞尔达战斗 HUD" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-塞尔达-选择.png" alt="塞尔达选择菜单" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 04 哈利波特 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">04</span>
+                <div>
+                  <h3 class="game-slide__title">哈利波特：魔法觉醒</h3>
+                  <p class="game-slide__meta">安卓 / iPad · RPG / 卡牌 · 体验时长 365 天</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">传奇决斗家</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p>社交不是功能模块，而是世界观体验的<strong>"深关系 + 强沉浸"</strong> 逻辑。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 圈层化结构</h4><p>世界 / 学院 / 社团 / 宿舍 / 场景 / 好友——由大到小的圈层，让玩家自然切换社交密度，强化"身处同一魔法世界"的连接感。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 策略社交</h4><p>卡牌快捷发送、卡组分享、组队求助等机制，让<strong>策略表达本身成为社交媒介</strong>。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 场景嵌入</h4><p>茶馆随机匹配、黑湖小船、学院休息室、占卜、高布石等玩法，把社交嵌入具体场景之中，而非独立入口。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-哈利波特魔法觉醒.png" alt="哈利波特魔法觉醒" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 05 蛋仔派对 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">05</span>
+                <div>
+                  <h3 class="game-slide__title">蛋仔派对</h3>
+                  <p class="game-slide__meta">安卓 · 休闲派对竞技 + UGC 创造 · 体验时长 70h+</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">等级 50 级</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p>轻量化、即时性的社交，服务于<strong>"这一局一起玩的快乐连接"</strong>，而非长期关系构建。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 非语言社交</h4><p>大量弱化语言沟通成本，依赖表情 / 动作 / 快捷语，低认知负担下完成情绪传递与协作沟通。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 工具层社交</h4><p>轻弹窗设计，对主玩法的视觉与操作干扰较低，社交作为"随时可调用的工具层"存在。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ UGC 生态</h4><p>玩家可创造地图供他人闯关、观赏打卡，让游戏保持长青。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-蛋仔派对.png" alt="蛋仔派对" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 06 梦幻西游 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">06</span>
+                <div>
+                  <h3 class="game-slide__title">梦幻西游 手游</h3>
+                  <p class="game-slide__meta">安卓 / PC · MMO / RPG · 体验时长 100h+</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">等级 64 级</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p><strong>"稳定关系 + 长期养成 + 日常循环"</strong> 构建的社交型 MMO。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 帮派核心</h4><p>承载日常活动 / 团队玩法 / 资源获取 / 身份归属 / 集体目标；固定队机制进一步强化稳定协作。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 日常 + 周期</h4><p>"日常驱动 + 周期活动"——师门 / 抓鬼 / 副本 / 帮战 / 跨服 / 节日，形成稳定循环 + 阶段性爆发。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 关系延伸</h4><p>婚姻、师徒等关系将情感连接延伸到游戏外的拟社交关系。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 经济循环</h4><p>装备 / 宠物 / 资源在玩家间流通，"养成成果"具备社交与交易价值。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-梦幻西游-主界面.png" alt="梦幻西游主界面" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-梦幻西游-册子.png" alt="梦幻西游图鉴册子" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-梦幻西游-战斗.png" alt="梦幻西游回合战斗" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 07 P5R -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">07</span>
+                <div>
+                  <h3 class="game-slide__title">女神异闻录 5 皇家版</h3>
+                  <p class="game-slide__meta">Steam · JRPG / 回合制战斗 · 体验时长 110h</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">解锁成就 60%</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p><strong>"高密度玩法 + 高风格化呈现 + 强节奏反馈"</strong> 把回合制变成低阻力、高爽感的决策体验。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 战斗决策</h4><p>属性克制 / 弱点 / 行动顺序 / 队伍技能组合等多层判断，但信息不堆叠——可流畅切换查看，保证决策节奏的连续性。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 视觉聚焦</h4><p>关键信息集中在核心视觉区域，降低多信息干扰带来的认知负担。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 演出反馈</h4><p>一击必杀 / 总攻击触发强冲击的动画演绎，让策略执行获得即时情绪回报；结算动画延续节奏，使回合制不枯燥。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-女神异闻录-战斗.png" alt="P5R 战斗界面" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-女神异闻录-选择页.png" alt="P5R 选择页" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 08 鸭科夫 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">08</span>
+                <div>
+                  <h3 class="game-slide__title">逃离鸭科夫</h3>
+                  <p class="game-slide__meta">Steam · 俯视角 PVE 射击 / 搜打撤 · 体验时长 129.9h</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">解锁成就 92%</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p>休闲化 Q 版美术 + 情景化扁平菜单，把硬核搜打撤变得"亲和"。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 视觉亲和力</h4><p>Q 版可爱风、建模简洁、UI 控件圆润、色彩明快饱和；交互层级深度浅，大部分功能两层内完成。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 情景化组织</h4><p>地窖里不同功能分配到不同工坊（药店 / 健身房 / 武器店），学习起来符合直觉；菜单界面则全屏展开。</p></article>
+                <article class="mod mod--warn"><h4 class="mod__h">⚠ 不足</h4><p>HUD 武器信息只显示弹药数与弹夹容量，<strong>缺乏低弹药预警</strong>——多次在激战中因未及时换弹而死。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image逃离鸭科夫.png" alt="逃离鸭科夫主界面" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-逃离鸭科夫-背包.png" alt="逃离鸭科夫背包系统" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 09 戴夫 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">09</span>
+                <div>
+                  <h3 class="game-slide__title">潜水员戴夫</h3>
+                  <p class="game-slide__meta">Switch · 冒险探索 / 模拟经营 / ARPG · 体验时长 50h</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">解锁成就 60%</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p><strong>"探索驱动 + 经营反馈"</strong> 双循环，让收集行为直接嵌入生产链条。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 双循环结构</h4><p>白天海底捕鱼与探索 ↔ 夜晚回寿司店经营。"下海获取资源 → 回店转化价值"形成持续动机闭环。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 节奏张弛</h4><p>白天因氧气 / 背包约束保持紧凑高密度决策，夜晚提供稳定回收，避免单一玩法的疲劳感。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 叙事钩子</h4><p>"传说生物" / "神秘海域" 在前期不断引入未知感与好奇心，使经营收益不仅是经济结果，也是冒险的动力。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-潜水员戴夫-主界面.png" alt="戴夫主界面" loading="lazy" /></figure>
+              <figure class="shot"><img src="assets/figma/image-潜水员戴夫-筛选.png" alt="戴夫资源筛选" loading="lazy" /></figure>
+            </div>
+          </article>
+
+          <!-- 10 洛克王国 -->
+          <article class="game-slide">
+            <div class="game-slide__text">
+              <header class="game-slide__head">
+                <span class="game-slide__no">10</span>
+                <div>
+                  <h3 class="game-slide__title">洛克王国：世界</h3>
+                  <p class="game-slide__meta">安卓 / PC · 大世界捉宠 · 体验时长 30 天</p>
+                </div>
+              </header>
+              <div class="achv-row">
+                <span class="achv-label">游戏成就</span>
+                <span class="achv-text">等级 33 级</span>
+              </div>
+              <div class="modules">
+                <article class="mod"><h4 class="mod__h">▶ 核心结论</h4><p>开放世界 + 捉宠 + 异步社交，构建偏自由驱动的轻沉浸体验。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 探索丰富度</h4><p>星星 / 宝箱 / 小游戏 / NPC 支线，让探索过程不枯燥。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 宠物多用途</h4><p>从单一战斗单位扩展为探索工具（骑乘 / 能力交互），增强玩家与世界的参与感。</p></article>
+                <article class="mod"><h4 class="mod__h">▶ 异步社交</h4><p>玩家可在不被打扰的情况下感知其他玩家的存在，社交压力低。</p></article>
+                <article class="mod mod--warn"><h4 class="mod__h">⚠ 不足</h4><p>系统层级不够清晰，宠物选择 / 培养这种高频界面缺乏指引；战斗信息分布分散，影响策略判断效率。</p></article>
+              </div>
+            </div>
+            <div class="game-slide__media">
+              <figure class="shot"><img src="assets/figma/image-洛克王国.png" alt="洛克王国" loading="lazy" /></figure>
+            </div>
+          </article>
+
+        </div>
+        <!-- 自定义滚动条（用 Figma 滑块组件外观）—— 放在视窗内右侧，避开 PNG lime 边 -->
+        <div class="scroll-track" aria-hidden="true">
+          <div class="scroll-thumb" id="scroll-thumb" style="--y:0%; --h:30%;"></div>
+        </div>
+      </div>
+
+      <footer class="screen-window__foot">
+        <button class="window-nav window-nav--prev" id="game-prev" aria-label="上一款">
+          <span class="window-nav__arrow">◀</span>
+          <span class="window-nav__txt">PREV</span>
+        </button>
+        <div class="game-dots" id="game-dots" role="tablist">
+          <!-- 由 JS 生成 -->
+        </div>
+        <button class="window-nav window-nav--next" id="game-next" aria-label="下一款">
+          <span class="window-nav__txt">NEXT</span>
+          <span class="window-nav__arrow">▶</span>
+        </button>
+      </footer>
+    </section>
+
+    <!-- 7 款简评 -->
+    <section class="section" data-theme="game">
+      <div class="section__h">
+        其他 7 款 · 简评
+        <span class="section__h-en">7 more · in brief</span>
+      </div>
+      <div class="section__body">
+        <p>下面这 7 款体验时长相对较短，但每一款都留下了一个值得记录的设计观察。</p>
+      </div>
+      <div style="margin-top: 16px; overflow-x: auto;">
+        <table class="game-table">
+          <thead><tr><th>#</th><th>游戏</th><th>类型</th><th>时长</th><th>成就</th><th>交互体验简述</th></tr></thead>
+          <tbody>
+            <tr><td>11</td><td class="gt-name">黑神话：悟空</td><td>类魂</td><td>100h</td><td>通关 + 90%</td><td>战斗界面中复杂的连招并没有提供很好的学习指引，学习成本高。</td></tr>
+            <tr><td>12</td><td class="gt-name">星球大战绝地：陨落的武士团</td><td>第三人称动作冒险</td><td>80h</td><td>通关 + 58%</td><td>地图设计十分有意思，符合星球大战世界观的全息投影、立体地图。</td></tr>
+            <tr><td>13</td><td class="gt-name">路易吉洋馆 3</td><td>RPG / 动作冒险</td><td>20h</td><td>通关</td><td>以捉鬼为核心交互，手电筒闪光、吸尘器吸拽有明显物理反馈。</td></tr>
+            <tr><td>14</td><td class="gt-name">星之卡比 探索发现</td><td>平台跳跃 / 动作冒险</td><td>50h</td><td>通关</td><td>无意识引导交互做得很好，新技能教学会弱吸引地放至右下角。</td></tr>
+            <tr><td>15</td><td class="gt-name">迷失 Stray</td><td>冒险解谜</td><td>30h</td><td>通关</td><td>以猫咪为视角的独特交互，攀爬、跳跃极度贴合性。</td></tr>
+            <tr><td>16</td><td class="gt-name">伊迪丝芬奇的记忆</td><td>第一人称叙事解谜 / 步行模拟</td><td>2h</td><td>通关</td><td>虚拟与现实结合得非常好，印象最深刻是切鱼片段——玩家通过交互和角色共鸣。</td></tr>
+            <tr><td>17</td><td class="gt-name">极乐迪斯科</td><td>文字叙事推理 / RPG</td><td>40h</td><td>通关</td><td>整体操作逻辑以键鼠为主，文字对话交互为核心，大量文本信息层级清晰。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <nav class="detail-nav" aria-label="卡带切换">
+      <a href="going-deeper.html" class="detail-nav__btn detail-nav__btn--prev" data-nav="prev">
+        <span class="detail-nav__caption">◀ 上一卡带</span>
+        <span>06 · 其他项目</span>
+      </a>
+      <a href="index.html" class="detail-nav__btn detail-nav__btn--home" data-nav="home">⌂ 返回主菜单</a>
+      <a href="ai-pipeline.html" class="detail-nav__btn detail-nav__btn--next" data-nav="next">
+        <span class="detail-nav__caption">下一卡带 ▶</span>
+        <span>02 · AI 驱动工作流</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="hintbar">
+    <span><kbd>←</kbd> <kbd>→</kbd> 切换卡带</span>
+    <span><kbd>B</kbd> / <kbd>Esc</kbd> 返回主菜单</span>
+    <span><kbd>M</kbd> 静音</span>
+  </footer>
+
+  <div class="crt-overlay" id="crt-overlay" aria-hidden="true"><div class="crt-line"></div></div>
+
+  <script src="script.js"></script>
+
+  <!-- 游戏拆解翻页器 -->
+  <script>
+    (() => {
+      const win = document.getElementById('game-window');
+      if (!win) return;
+      const track = document.getElementById('game-track');
+      const slides = track.querySelectorAll('.game-slide');
+      const total = slides.length;
+      const $current = document.getElementById('game-current');
+      const $dots = document.getElementById('game-dots');
+      const $prev = document.getElementById('game-prev');
+      const $next = document.getElementById('game-next');
+
+      let idx = 0;
+
+      // 生成 dot
+      slides.forEach((_, i) => {
+        const b = document.createElement('button');
+        b.className = 'game-dot';
+        b.type = 'button';
+        b.setAttribute('role', 'tab');
+        b.setAttribute('aria-label', `第 ${String(i+1).padStart(2,'0')} 款`);
+        b.dataset.go = String(i);
+        b.textContent = String(i+1).padStart(2, '0');
+        b.addEventListener('click', () => goTo(i));
+        $dots.appendChild(b);
+      });
+      const dots = $dots.querySelectorAll('.game-dot');
+
+      function goTo(n) {
+        idx = ((n % total) + total) % total;
+        track.style.transform = `translateX(${-idx * 100}%)`;
+        $current.textContent = String(idx + 1).padStart(2, '0');
+        slides.forEach((s, i) => s.classList.toggle('is-active', i === idx));
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+        // 切换后让活动 slide 回到顶部，并刷新滑块
+        const active = slides[idx];
+        if (active) active.scrollTop = 0;
+        requestAnimationFrame(updateScrollThumb);
+      }
+
+      // ─── 自定义滚动条（用 Figma 滑块组件外观）─────────────
+      const $scrollTrack = document.querySelector('.screen-window .scroll-track');
+      const $scrollThumb = document.getElementById('scroll-thumb');
+      function updateScrollThumb() {
+        if (!$scrollThumb || !$scrollTrack) return;
+        const active = slides[idx];
+        if (!active) return;
+        const sh = active.scrollHeight;
+        const ch = active.clientHeight;
+        if (sh <= ch + 1) {
+          $scrollTrack.classList.add('is-hidden');
+          return;
+        }
+        $scrollTrack.classList.remove('is-hidden');
+        const ratio = active.scrollTop / (sh - ch);
+        const thumbH = Math.max(15, (ch / sh) * 100);   // 最小 15%
+        const thumbY = ratio * (100 - thumbH);
+        $scrollThumb.style.setProperty('--y', `${thumbY}%`);
+        $scrollThumb.style.setProperty('--h', `${thumbH}%`);
+      }
+      slides.forEach(s => s.addEventListener('scroll', () => {
+        if (s.classList.contains('is-active')) updateScrollThumb();
+      }, { passive: true }));
+      window.addEventListener('resize', updateScrollThumb);
+
+      $prev.addEventListener('click', () => goTo(idx - 1));
+      $next.addEventListener('click', () => goTo(idx + 1));
+
+      // 键盘 ← →（仅当 game-window 在视口内时响应）
+      window.addEventListener('keydown', (e) => {
+        // detail 页的 ← → 已经在 script.js 用于切换卡带
+        // 这里用 [ ] 作为内部翻页快捷键
+        if (e.key === '[') { goTo(idx - 1); }
+        if (e.key === ']') { goTo(idx + 1); }
+      });
+
+      // 触摸滑动
+      let sx = 0, dx = 0;
+      track.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; dx = 0; }, { passive: true });
+      track.addEventListener('touchmove', (e) => { dx = e.touches[0].clientX - sx; }, { passive: true });
+      track.addEventListener('touchend', () => {
+        if (Math.abs(dx) > 60) goTo(dx < 0 ? idx + 1 : idx - 1);
+      });
+
+      goTo(0);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>卡带 02 · AI 驱动工作流 · 蒙津源作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-crt="off" data-page="detail" data-cart="ai-pipeline">
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="statusbar">
+    <div class="statusbar__left"><a href="index.html" class="logo">▣ 蒙津源_OS</a></div>
+    <nav class="statusbar__nav" aria-label="主导航">
+      <a href="index.html">主页</a>
+      <a href="about.html">关于</a>      <a href="contact.html">联机</a>
+    </nav>
+    <div class="statusbar__right">
+      <span class="badge badge--pink"><span class="badge__dot"></span> 交互设计 (UX) 岗位</span>
+      <button class="btn-ghost" id="lang-toggle">中 / EN</button>
+      <button class="btn-ghost" id="mute-toggle" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main class="detail">
+
+    <p class="crumb"><a href="index.html">主菜单</a><span class="crumb__sep">/</span>卡带 02<span class="crumb__sep">/</span>AI 驱动工作流</p>
+
+    <section class="hero" data-theme="ai">
+      <div class="hero__bg" style="background-image:url('assets/images/ai-pipeline-hero.png');"></div>
+      <div class="hero__top">
+        <div class="hero__no">02</div>
+        <div class="hero__kind">CART · 实践成果</div>
+      </div>
+      <div class="hero__title-en">AI PIPELINE</div>
+      <h1 class="hero__title-cn">AI 驱动工作流</h1>
+      <p class="hero__sub">把 AI 从一个"听一句话自由发挥"的单点生成工具，升级为一条<strong style="color:var(--theme-ai)">读取规范并按规则生成</strong>的 Agent 工作流。</p>
+      <div class="hero__tags">
+        <span class="tag tag--theme">Spec-Driven</span>
+        <span class="tag tag--theme">ProtoGen</span>
+        <span class="tag">MCP</span>
+        <span class="tag">Figma</span>
+        <span class="tag">CodeMaker</span>
+      </div>
+    </section>
+
+    <section class="section" data-theme="ai">
+      <div class="section__h">
+        1 · 重构 AI–Figma 工作流
+        <span class="section__h-en">Why move beyond "AI draws for me"</span>
+      </div>
+      <div class="section__body">
+        <p>过去用 AI 画界面的标准流程是"prompt 一段需求 → AI 输出一张图"，结果是<strong>结果不可控、风格不可继承、流程不可复现</strong>。这条路径解决不了真正的产品问题：缺少控件库的约束、缺少品牌规范的承接、缺少与 Figma 文件的双向打通。</p>
+        <p>这一年我做的事，是把这条单点链路改造成<strong>"从需求 → IDD 交互设计文档 → Layout DSL → Component Mapping → Figma 渲染"的五段流水线</strong>。AI 在每一段只负责一件确定的事，结果可审计、可复用、可被下一阶段消费。</p>
+      </div>
+
+      <figure class="detail-img">
+        <img src="assets/images/ai-concept.png" alt="从 AI 辅助画图到 Agent 自动化界面搭建" loading="lazy" />
+        <figcaption>▸ 核心命题 · 从「AI 辅助画图」到「Agent 自动化界面搭建」</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" data-theme="ai">
+      <div class="section__h">
+        2 · Spec-Driven 与管线搭建
+        <span class="section__h-en">From prompt-driven to spec-driven</span>
+      </div>
+      <div class="section__body">
+        <p><strong>Spec-Driven</strong> 是指用结构化的规范驱动生成——比如控件库、设计规范、组件规则、交互文档，把 AI 的工作方式从"听一句话自由发挥"，转变为"读取规范并按规则生成"。</p>
+        <p>这不只是更好的 prompt，而是一套<strong>把人类设计师的隐性知识"显式化"</strong>的方法：颜色 token、字体阶梯、布局节奏、控件用法、状态变化⋯⋯当这些都被结构化地写进 JSON / Markdown 后，AI 才有机会做出"看起来是同一个团队做的"的结果。</p>
+      </div>
+
+      <figure class="detail-img">
+        <img src="assets/images/ai-spec.png" alt="Spec-Driven 管线全景：核心链路 → 阶段 → 管线示意" loading="lazy" />
+        <figcaption>▸ Spec-Driven 三段链路：控件库 / 设计规范 / 交互文档 → AI 读取规范并按规则生成</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" data-theme="ai">
+      <div class="section__h">
+        3 · 管线搭建效果
+        <span class="section__h-en">The 4-stage pipeline</span>
+      </div>
+      <div class="section__body">
+        <p>整套管线分为四个串行阶段，每一阶段的产物都是下一阶段的输入：</p>
+      </div>
+
+      <div class="timeline" style="margin-top: 20px;">
+        <div class="timeline__stage">
+          <div class="timeline__no">STAGE 01</div>
+          <div class="timeline__h">控件库规范化</div>
+          <div class="timeline__body">让 AI 理解每个控件 <em>是什么 · 用在哪里 · 怎么用</em>。</div>
+        </div>
+        <div class="timeline__stage">
+          <div class="timeline__no">STAGE 02</div>
+          <div class="timeline__h">设计规范沉淀</div>
+          <div class="timeline__body">分辨率、布局模式、颜色 / 字体规范等，全部 token 化。</div>
+        </div>
+        <div class="timeline__stage">
+          <div class="timeline__no">STAGE 03</div>
+          <div class="timeline__h">生成可调用 SKILL</div>
+          <div class="timeline__body">把规范打包成可被 Claude / Codex 等 Agent 调用的 <code>SKILL.md</code>。</div>
+        </div>
+        <div class="timeline__stage">
+          <div class="timeline__no">STAGE 04</div>
+          <div class="timeline__h">MCP 连接 Figma</div>
+          <div class="timeline__body">让 AI 能连接 Figma，调用 API，读取信息，生成产物并回写。</div>
+        </div>
+        <div class="timeline__stage">
+          <div class="timeline__no">STAGE 05</div>
+          <div class="timeline__h">Agent 编排</div>
+          <div class="timeline__body">五个 ProtoGen Skill 串成可重放的流水线，单需求一键出图。</div>
+        </div>
+      </div>
+
+      <figure class="detail-img">
+        <img src="assets/images/ai-pipeline-hero.png" alt="管线搭建效果 · 4 阶段产物展示" loading="lazy" />
+        <figcaption>▸ 4 阶段产物示例：控件库规范化 → 设计规范 → 生成 SKILL.md → MCP 连接</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" data-theme="ai">
+      <div class="section__h">
+        4 · 实操演示
+        <span class="section__h-en">In action · CodeMaker + Vibma</span>
+      </div>
+      <div class="section__body">
+        <p>在 CodeMaker 中调用 <code>vibma</code> 工具集（<code>instances</code> · <code>frames</code> · <code>components</code> ...），让 Agent 自动读取策划需求文档，输出完整的<strong>预约组队功能</strong>策划文档与界面清单：</p>
+        <ul>
+          <li>核心界面（必做 6 个）：发起预约界面 / 弹窗 · 预约小队界面 · 修改任务目标弹窗 · 好友邀请 / 模板喊话界面 · 被邀请响应 / 预约详情弹窗</li>
+          <li>每个界面包含字段、状态、按钮、限制提示，可直接进入下一阶段 Layout DSL 生成</li>
+          <li>整条链路在<strong>不到 5 分钟内</strong>从一句策划需求，跑到可在 Figma 渲染的语义布局</li>
+        </ul>
+      </div>
+
+      <figure class="detail-img">
+        <img src="assets/images/ai-demo.png" alt="CodeMaker + Vibma 实操：Agent 自动生成策划需求文档" loading="lazy" />
+        <figcaption>▸ CodeMaker 内调用 vibma 工具集 · Agent 正在自动生成「预约组队」策划文档与界面清单</figcaption>
+      </figure>
+    </section>
+
+    <nav class="detail-nav" aria-label="卡带切换">
+      <a href="game-experience.html" class="detail-nav__btn detail-nav__btn--prev" data-nav="prev">
+        <span class="detail-nav__caption">◀ 上一卡带</span>
+        <span>01 · 游戏体验概览</span>
+      </a>
+      <a href="index.html" class="detail-nav__btn detail-nav__btn--home" data-nav="home">⌂ 返回主菜单</a>
+      <a href="pacoo.html" class="detail-nav__btn detail-nav__btn--next" data-nav="next">
+        <span class="detail-nav__caption">下一卡带 ▶</span>
+        <span>03 · Pacoo</span>
+      </a>
+    </nav>
+
+  </main>
+  <button class="page-jump" id="page-jump" type="button" aria-label="到达底部"><img src="assets/figma/icon-到达底部.png" alt="到达底部" /></button>
+
+
+
+  <footer class="hintbar">
+    <span><kbd>←</kbd> <kbd>→</kbd> 切换卡带</span>
+    <span><kbd>B</kbd> / <kbd>Esc</kbd> 返回主菜单</span>
+    <span><kbd>M</kbd> 静音</span>
+  </footer>
+
+  <div class="crt-overlay" id="crt-overlay" aria-hidden="true"><div class="crt-line"></div></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

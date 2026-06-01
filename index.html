@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蒙津源 · 个人作品集 2026</title>
+  <meta name="description" content="蒙津源 · 游戏体验设计师 · 个人作品集 2026" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-crt="off" data-page="home">
+
+  <!-- 1. 开机自检 overlay -->
+  <div id="boot" class="boot">
+    <div class="boot__inner">
+      <p class="boot__title">蒙津源 · 系统 v2026</p>
+      <p class="boot__divider">━━━━━━━━━━━━━━━━━━━━━━</p>
+      <ul class="boot__log">
+        <li>&gt; 正在加载卡带 ......        <span class="boot__ok">完成</span></li>
+        <li>&gt; 挂载 /作品集 ......        <span class="boot__ok">完成</span></li>
+        <li>&gt; 检查输入设备 ......        <span class="boot__ok">完成</span></li>
+        <li>&gt; 系统就绪。</li>
+      </ul>
+      <p class="boot__press">[ 按 A 键 开始 ]</p>
+    </div>
+  </div>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="pixel-confetti" aria-hidden="true">
+    <span style="--x:8%;  --y:12%; --c:var(--accent-pink);"></span>
+    <span style="--x:18%; --y:88%; --c:var(--accent-lime);"></span>
+    <span style="--x:24%; --y:24%; --c:var(--accent-amber);"></span>
+    <span style="--x:42%; --y:90%; --c:var(--accent-pink);"></span>
+    <span style="--x:58%; --y:14%; --c:var(--accent-cyan);"></span>
+    <span style="--x:72%; --y:84%; --c:var(--accent-lime);"></span>
+    <span style="--x:86%; --y:18%; --c:var(--accent-pink);"></span>
+    <span style="--x:92%; --y:76%; --c:var(--accent-amber);"></span>
+  </div>
+
+  <header class="statusbar">
+    <div class="statusbar__left">
+      <span class="logo">▣ 蒙津源_OS</span>
+    </div>
+    <nav class="statusbar__nav" aria-label="主导航">
+      <a href="index.html" class="is-active">主页</a>
+      <a href="about.html">关于</a>
+      <a href="contact.html">联机</a>
+    </nav>
+    <div class="statusbar__right">
+      <span class="badge badge--pink" title="求职意向">
+        <span class="badge__dot"></span> 交互设计 (UX) 岗位
+      </span>
+      <button class="btn-ghost" id="lang-toggle" title="切换语言">中 / EN</button>
+      <button class="btn-ghost" id="mute-toggle" title="静音 (M)" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main class="home">
+    <section class="home__hero">
+      <p class="home__caption">PORTFOLIO 2026 · 游戏体验设计师 · 蒙津源</p>
+      <h1 class="home__title">
+        <img src="assets/figma/title-select-cartridge.svg" alt="请选择卡带" class="home__title-img" />
+        <span class="home__title-en">SELECT CARTRIDGE</span>
+      </h1>
+      <p class="home__hint">← → 选择 · A 键进入 · M 键静音 · TAB 切换语言</p>
+    </section>
+
+    <!-- 6 张卡带 · v0.8 · Figma 组件 PNG + 内联 SVG 选中框 -->
+    <div class="cart-row" id="cart-row" role="list">
+
+      <div class="cart-slot" data-theme="game">
+        <button class="cart" role="listitem" data-theme="game" data-slug="game-experience">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-01.png" alt="GAME EXP · 游戏体验概览" class="cart__img" />
+        </button>
+        <span class="cart__meta">17款 · 1200+</span>
+      </div>
+
+      <div class="cart-slot" data-theme="ai">
+        <button class="cart" role="listitem" data-theme="ai" data-slug="ai-pipeline">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-02.png" alt="AI PIPE · AI 驱动工作流" class="cart__img" />
+        </button>
+        <span class="cart__meta">Spec-Driven</span>
+      </div>
+
+      <div class="cart-slot" data-theme="pacoo">
+        <button class="cart" role="listitem" data-theme="pacoo" data-slug="pacoo">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-03.png" alt="PACOO · 爬宠缸品牌设计" class="cart__img" />
+        </button>
+        <span class="cart__meta">团队 · 交互</span>
+      </div>
+
+      <div class="cart-slot" data-theme="mewmate">
+        <button class="cart" role="listitem" data-theme="mewmate" data-slug="mewmate">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-04.png" alt="Mew Mate · 智能陪宠机器人" class="cart__img" />
+        </button>
+        <span class="cart__meta">个人 · 毕设 · 学院收藏</span>
+      </div>
+
+      <div class="cart-slot" data-theme="inovance">
+        <button class="cart" role="listitem" data-theme="inovance" data-slug="inovance">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-05.png" alt="INOVANCE · 汇川品牌与展会" class="cart__img" />
+        </button>
+        <span class="cart__meta">团队 · ToB · 体验设计</span>
+      </div>
+
+      <div class="cart-slot" data-theme="deeper">
+        <button class="cart" role="listitem" data-theme="deeper" data-slug="going-deeper">
+          <svg class="cart__frame" viewBox="0 0 225 294" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <path d="M6.5 14.5L12.5 7.5H189.5L216.366 35V279.5L208.5 286.5H142.5L139.5 283H84.5L80.5 286.5H14L6.5 279V14.5Z" stroke="currentColor" stroke-width="2" shape-rendering="crispEdges"/>
+          </svg>
+          <img src="assets/figma/cart-06.png" alt="DEEPER + · 其他项目展示" class="cart__img" />
+        </button>
+        <span class="cart__meta">兴趣 · 手绘</span>
+      </div>
+
+    </div>
+
+    <div class="sys-row">
+      <button class="sys-cart sys-cart--about" data-theme="about" data-slug="about">
+        <img src="assets/figma/about-bubble.png" alt="HI" class="sys-cart__bubble-img" />
+        <img src="assets/figma/about-icon.png" alt="" class="sys-cart__icon-img" aria-hidden="true" />
+        <span class="sys-cart__title">关于我</span>
+        <span class="sys-cart__hint">角色信息 · ABOUT</span>
+      </button>
+      <button class="sys-cart sys-cart--contact" data-theme="contact" data-slug="contact">
+        <span class="sys-cart__icon-stack" aria-hidden="true">
+          <img src="assets/figma/icon-联机.png" alt="" class="sys-cart__icon-img sys-cart__icon-img--off" />
+          <img src="assets/figma/icon-联机打开.png" alt="" class="sys-cart__icon-img sys-cart__icon-img--on" />
+        </span>
+        <span class="sys-cart__title">联机</span>
+        <span class="sys-cart__hint">联系 / 存档 · CONTACT</span>
+      </button>
+    </div>
+
+    <!-- 当前选中预览栏 · 空状态由 script.js 注入 -->
+    <div class="preview" id="preview" aria-live="polite">
+      <span class="preview__label" id="preview-label">▸ 待机</span>
+      <span class="preview__name" id="preview-name">—— 请选择卡带 ——</span>
+      <span class="preview__desc" id="preview-desc">鼠标悬停查看 · ← → 选择 · A / Enter 进入</span>
+    </div>
+  </main>
+
+  <footer class="hintbar">
+    <span><kbd>A</kbd> / <kbd>Enter</kbd> 进入</span>
+    <span><kbd>B</kbd> / <kbd>Esc</kbd> 返回</span>
+    <span><kbd>←</kbd> <kbd>→</kbd> 选择卡带</span>
+    <span><kbd>Tab</kbd> 切换语言</span>
+    <span><kbd>M</kbd> 静音</span>
+  </footer>
+
+  <div class="crt-overlay" id="crt-overlay" aria-hidden="true">
+    <div class="crt-line"></div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

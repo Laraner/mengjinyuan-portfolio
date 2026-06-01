@@ -1,0 +1,334 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于我 · 蒙津源作品集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-crt="off" data-page="detail" data-cart="about">
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="statusbar">
+    <div class="statusbar__left"><a href="index.html" class="logo">▣ 蒙津源_OS</a></div>
+    <nav class="statusbar__nav" aria-label="主导航">
+      <a href="index.html">主页</a>
+      <a href="about.html" class="is-active">关于</a>
+      <a href="contact.html">联机</a>
+    </nav>
+    <div class="statusbar__right">
+      <span class="badge badge--pink"><span class="badge__dot"></span> 交互设计 (UX) 岗位</span>
+      <button class="btn-ghost" id="lang-toggle">中 / EN</button>
+      <button class="btn-ghost" id="mute-toggle" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+
+  <main class="detail">
+
+    <p class="crumb"><a href="index.html">主菜单</a><span class="crumb__sep">/</span>系统<span class="crumb__sep">/</span>关于我</p>
+
+    <!-- HERO -->
+    <section class="hero" data-theme="about">
+      <div class="hero__top">
+        <img src="assets/figma/about-icon.png" alt="" class="hero__icon-img" aria-hidden="true" />
+        <div class="hero__kind">SYS · 角色信息</div>
+      </div>
+      <div class="hero__title-en">ABOUT ME</div>
+      <h1 class="hero__title-cn">关于我</h1>
+      <p class="hero__sub">"每一次玩游戏，我都会从玩家的视角感知体验痛点，从设计师的视角反思游戏设计"</p>
+    </section>
+
+    <!-- ────────── 角色档案 ────────── -->
+    <section class="section" data-theme="about">
+      <div class="section__h">
+        角色档案
+        <span class="section__h-en">Profile</span>
+      </div>
+
+      <div class="profile-grid">
+        <!-- 像素卡牌 · 鼠标悬浮触发轻微 3D 翻转 -->
+        <div class="portrait-card" id="portrait-card">
+          <div class="portrait-card__inner">
+            <img src="assets/figma/卡牌.png" alt="蒙津源角色卡" class="portrait-card__img"
+                 onerror="this.onerror=null; this.src='assets/figma/personal-photo.png'; this.parentElement.classList.add('is-fallback');" />
+            <div class="portrait-card__shine" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="profile-info">
+          <p class="profile-job">JOB · 游戏体验设计师 / Game Experience Designer</p>
+
+          <div class="profile-hero-line">
+            <span class="profile-hi-text" id="profile-hi-text"
+                  data-typewriter data-speed="140" data-delay="450" data-autoplay="true"
+                  aria-label="Hi！我是 蒙津源"><span class="profile-hi-text__greet">Hi！</span><span class="profile-hi-text__name">我是 蒙津源</span></span>
+          </div>
+
+          <!-- 现居地 卡片 -->
+          <article class="info-card">
+            <header class="info-card__head">
+              <span class="card-label">现居地</span>
+              <span class="card-label-en">Location</span>
+            </header>
+            <div class="info-card__body">
+              <span class="info-row">
+                <span class="info-row__key">城市</span>
+                <span class="info-row__val">广东 · 广州</span>
+              </span>
+              <span class="info-row">
+                <span class="info-row__key">状态</span>
+                <span class="info-row__val info-row__val--hl">寻求交互设计 (UX) 岗位</span>
+              </span>
+            </div>
+          </article>
+
+          <!-- 教育背景 卡片 -->
+          <article class="info-card">
+            <header class="info-card__head">
+              <span class="card-label">教育背景</span>
+              <span class="card-label-en">Education</span>
+            </header>
+            <div class="info-card__body">
+              <div class="edu-item edu-item--current">
+                <span class="edu-tag">现就读</span>
+                <div class="edu-time">2024 — 2027</div>
+                <div class="edu-name"><strong>广州美术学院</strong> · 交互设计方向 · 研究生</div>
+                <div class="edu-desc">关注游戏化与复杂系统体验，参与过 To B 产品体验设计、设计驱动型品牌创新及智能驾驶交互项目。</div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-time">2019 — 2023</div>
+                <div class="edu-name"><strong>广西师范大学</strong> · 产品设计方向 · 本科</div>
+                <div class="edu-desc">关注智能化、情感化设计，GPA 3.89，年级排名 1 / 65。</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ────────── 实习工作经历 ────────── -->
+    <article class="info-card info-card--standalone">
+      <header class="info-card__head">
+        <span class="card-label">实习工作经历</span>
+        <span class="card-label-en">Internship</span>
+      </header>
+      <div class="info-card__body">
+        <div class="work-item">
+          <img src="assets/figma/icon-netease.png" alt="网易游戏" class="work-logo" />
+          <div class="work-content">
+            <div class="work-title">
+              <span class="work-title-name">游戏体验设计</span>
+              <span class="work-title-org">@ 网易游戏</span>
+              <span class="work-title-time">2026.3 — 至今</span>
+            </div>
+
+            <ol class="work-bullets">
+              <li>
+                <div class="work-bullet-head">
+                  <span class="bullet-no">01</span>
+                  <span class="bullet-title">AI 工作流搭建研究</span>
+                </div>
+                <p class="work-bullet-body">使用 AI agent 搭建管线，构建团队规范体系，主攻 AI 工作流验证，沉淀 AI 使用方法论。</p>
+              </li>
+              <li>
+                <div class="work-bullet-head">
+                  <span class="bullet-no">02</span>
+                  <span class="bullet-title">《梦幻西游》手游的交互设计</span>
+                </div>
+                <p class="work-bullet-body">负责《梦幻西游》手游的日常维护、版本活动的交互需求全流程落地，完成需求拆解、用户流梳理、交互原型与高保真界面设计，保障活动模块的体验一致性与上线效率。</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ────────── 3 列：技能 / AI / 项目 ────────── -->
+    <div class="three-col">
+
+      <!-- 技能与软实力 -->
+      <article class="info-card">
+        <header class="info-card__head">
+          <span class="card-label">技能与软实力</span>
+          <span class="card-label-en">Skills</span>
+        </header>
+        <div class="info-card__body">
+          <div class="skill-tools">
+            <div class="skill-group">
+              <div class="skill-group__label">交互原型</div>
+              <div class="skill-group__icons">
+                <img src="assets/figma/图标/figma软件.png" alt="Figma" class="tool-icon" />
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-group__label">平面绘图</div>
+              <div class="skill-group__icons">
+                <img src="assets/figma/图标/ps.png" alt="Photoshop" class="tool-icon" />
+                <img src="assets/figma/图标/ai.png" alt="Illustrator" class="tool-icon" />
+              </div>
+            </div>
+            <div class="skill-group">
+              <div class="skill-group__label">建模渲染</div>
+              <div class="skill-group__icons">
+                <img src="assets/figma/图标/犀牛.png" alt="Rhino" class="tool-icon" />
+                <img src="assets/figma/图标/keyshot.png" alt="KeyShot" class="tool-icon" />
+              </div>
+            </div>
+          </div>
+          <p class="info-card__text">熟悉原型、流程与设计协作，擅长从问题出发拆解需求、构建信息架构，并以多维度评估设计效果。</p>
+        </div>
+      </article>
+
+      <!-- AI 应用能力 -->
+      <article class="info-card">
+        <header class="info-card__head">
+          <span class="card-label">AI应用能力</span>
+          <span class="card-label-en">AI Stack</span>
+        </header>
+        <div class="info-card__body">
+          <div class="ai-icons">
+            <img src="assets/figma/icon-chatgpt.png" alt="ChatGPT" class="ai-icon" />
+            <img src="assets/figma/icon-gemini.png" alt="Gemini" class="ai-icon" />
+            <img src="assets/figma/icon-claude.png" alt="Claude" class="ai-icon" />
+            <img src="assets/figma/icon-figma.png" alt="Figma" class="ai-icon" />
+            <img src="assets/figma/icon-vscode.png" alt="VS Code" class="ai-icon" />
+          </div>
+          <div class="ai-headline">AI 驱动的 UX 工作流设计能力</div>
+          <p class="info-card__text">基于 VS Code 与 GPT / Claude 等大模型，打通 Figma 插件开发、设计系统审计与交互文档生成流程，构建设计管线并实现标准化界面的高效自动化生产。</p>
+        </div>
+      </article>
+
+      <!-- 项目经验 -->
+      <article class="info-card">
+        <header class="info-card__head">
+          <span class="card-label">项目经验</span>
+          <span class="card-label-en">Projects</span>
+        </header>
+        <div class="info-card__body">
+          <div class="project-item">
+            <div class="project-title">
+              <strong>Pacoo</strong> 个性化爬宠缸品牌创新设计
+              <span class="project-tag">UI 设计</span>
+            </div>
+            <p class="project-desc">负责智能爬宠缸 App 的整体交互设计。</p>
+          </div>
+          <div class="project-item">
+            <div class="project-title">
+              <strong>游戏化设计文献综述研究</strong>
+              <span class="project-tag">理论研究</span>
+            </div>
+            <p class="project-desc">个人项目，基于对游戏化交互的热爱，系统性梳理 50+ 国内外游戏化核心文献，形成结构化综述报告并沉淀可复用的游戏化设计思路。</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- ────────── 求职意向 ────────── -->
+    <section class="section" data-theme="about">
+      <div class="section__h">
+        我在找什么样的工作
+        <span class="section__h-en">What I'm looking for</span>
+      </div>
+      <div class="section__body">
+        <p><strong>方向</strong>：游戏体验设计 / 交互设计 / UX 研究</p>
+        <p style="margin-top: 8px;"><strong>我的优势</strong>：</p>
+        <ol class="advantage-list">
+          <li>我有比较完整的游戏项目落地经验，能够参与需求到上线的完整流程，并且理解研发协作节奏；</li>
+          <li>美术生出身，交互设计研究方向，我既熟练掌握交互设计理论与方法，也有一定的 UI 视觉能力，可以比较独立地推动方案落地；</li>
+          <li>主动学习新知识，拥抱前沿，积极学习和使用 AI，包括 AI 辅助设计、AI 搭建工作流，提升工作效率。</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 详情页底部导航 -->
+    <nav class="detail-nav" aria-label="卡带切换">
+      <a href="index.html" class="detail-nav__btn detail-nav__btn--prev" data-nav="prev">
+        <span class="detail-nav__caption">◀ 返回</span>
+        <span>主菜单</span>
+      </a>
+      <a href="index.html" class="detail-nav__btn detail-nav__btn--home" data-nav="home">⌂ 主菜单</a>
+      <a href="contact.html" class="detail-nav__btn detail-nav__btn--next" data-nav="next">
+        <span class="detail-nav__caption">下一步 ▶</span>
+        <span>联机 / 取得联系</span>
+      </a>
+    </nav>
+
+  </main>
+
+  <footer class="hintbar">
+    <span><kbd>B</kbd> / <kbd>Esc</kbd> 返回主菜单</span>
+    <span><kbd>M</kbd> 静音</span>
+  </footer>
+
+  <div class="crt-overlay" id="crt-overlay" aria-hidden="true"><div class="crt-line"></div></div>
+
+  <script src="script.js"></script>
+
+  <!-- 角色卡牌 3D 倾斜跟随鼠标 + 入场晃动 + Hi 打字机 -->
+  <script>
+    (() => {
+      const card = document.getElementById('portrait-card');
+      if (!card) return;
+      const inner = card.querySelector('.portrait-card__inner');
+      const shine = card.querySelector('.portrait-card__shine');
+      const MAX_TILT = 12;       // 最大旋转角度（°）
+
+      // —— 入场晃动：阻尼正弦 · 缓慢轻微 ——
+      let wiggling = true;
+      const wiggleStart = performance.now();
+      const WIGGLE_MS = 3200;   // 总时长 3.2s · 缓慢
+      const CYCLES = 1.4;        // 仅 1.4 个周期 · 轻微
+      const AMP_Y = 5;           // 左右最大 ±5°
+      const AMP_X = 1.6;         // 俯仰仅 ±1.6°
+      function wiggle(now) {
+        if (!wiggling) return;
+        const t = (now - wiggleStart) / WIGGLE_MS;
+        if (t >= 1) {
+          inner.style.setProperty('--ry', '0deg');
+          inner.style.setProperty('--rx', '0deg');
+          wiggling = false;
+          return;
+        }
+        // ease-out 阻尼（cubic）→ 越往后越细微
+        const damp = Math.pow(1 - t, 1.6);
+        const ry = Math.sin(t * Math.PI * 2 * CYCLES) * AMP_Y * damp;
+        const rx = Math.cos(t * Math.PI * 2 * CYCLES) * AMP_X * damp;
+        inner.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+        inner.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+        requestAnimationFrame(wiggle);
+      }
+      requestAnimationFrame(wiggle);
+
+      card.addEventListener('pointermove', (e) => {
+        wiggling = false; // 鼠标接管，停止入场晃动
+        const r = card.getBoundingClientRect();
+        const nx = ((e.clientX - r.left) / r.width  - 0.5) * 2;   // -1 ~ 1
+        const ny = ((e.clientY - r.top)  / r.height - 0.5) * 2;
+        inner.style.setProperty('--rx', `${(-ny * MAX_TILT).toFixed(2)}deg`);
+        inner.style.setProperty('--ry', `${( nx * MAX_TILT).toFixed(2)}deg`);
+        if (shine) {
+          shine.style.setProperty('--sx', `${(nx * 100 + 50).toFixed(0)}%`);
+          shine.style.setProperty('--sy', `${(ny * 100 + 50).toFixed(0)}%`);
+          shine.style.opacity = '0.55';
+        }
+        card.classList.add('is-hovering');
+      });
+
+      card.addEventListener('pointerleave', () => {
+        inner.style.setProperty('--rx', '0deg');
+        inner.style.setProperty('--ry', '0deg');
+        if (shine) shine.style.opacity = '0';
+        card.classList.remove('is-hovering');
+      });
+
+      // Hi 打字机由通用 Typewriter 组件（script.js 中）通过 data-typewriter 自动绑定
+    })();
+  </script>
+    })();
+  </script>
+</body>
+</html>
